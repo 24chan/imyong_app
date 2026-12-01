@@ -6,6 +6,7 @@ import { AccountCard } from '../features/account/AccountCard';
 import { AlertSettingsCard } from '../features/alerts/AlertSettings';
 import { CommunitySettings } from '../features/account/CommunitySettings';
 import { Card, ListRow, Screen, Segmented, Txt } from '../components/ui';
+import { AppVersionCard } from '../features/account/AppVersionCard';
 import { Level, ThemePref, useAppSettings } from '../store/AppSettings';
 import { checkServer, clearDataCache } from '../data/repository';
 import { fill, LEGAL } from '../legal/info';
@@ -51,6 +52,8 @@ export default function SettingsScreen() {
     <Screen>
       <AccountCard />
       <CommunitySettings />
+
+      <AppVersionCard />
 
       <Card>
         <Txt variant="heading">화면 테마</Txt>
