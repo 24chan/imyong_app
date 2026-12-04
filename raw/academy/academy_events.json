@@ -1,30 +1,6 @@
 {
- "built": "2026-12-04T08:25:44+09:00",
+ "built": "2026-12-05T07:37:05+09:00",
  "events": [
-  {
-   "source_key": "ssamplus|2026-11-27|special|secondary|국어송헌김준팀최종합격을위한2차수업실연대비특강",
-   "academy": "KG에듀원 희소·쌤플러스",
-   "kind": "special",
-   "title": "[국어 송헌/김준팀] 최종합격을 위한 2차 수업실연 대비 특강",
-   "starts_on": "2026-11-27",
-   "level": "secondary",
-   "area": "second",
-   "subject_code": "korean",
-   "url": "https://www.ssamplus.com/notice/26556",
-   "raw": "[국어 송헌/김준팀] 최종합격을 위한 2차 수업실연 대비 특강 안내"
-  },
-  {
-   "source_key": "ssamplus|2026-11-30|open|secondary|역사김구팀12월2차대비반11월30일단하루추가접수진행",
-   "academy": "KG에듀원 희소·쌤플러스",
-   "kind": "open",
-   "title": "[역사 김구팀] 12월 2차 대비반 💙11월 30일 단 하루! 추가 접수 진행💙",
-   "starts_on": "2026-11-30",
-   "level": "secondary",
-   "area": "second",
-   "subject_code": "history",
-   "url": "https://www.ssamplus.com/notice/26619",
-   "raw": "[역사 김구팀] 12월 2차 대비반 💙11월 30일 단 하루! 추가 접수 진행💙"
-  },
   {
    "source_key": "ssamplus|2026-11-30|mock|elementary|911월모의고사반개강",
    "academy": "KG에듀원 희소·쌤플러스",
@@ -84,6 +60,18 @@
    "subject_code": null,
    "url": "https://www.ssamplus.com/inc/fullsize/2028_presentation/apply",
    "raw": "12/12(토) 설명회 신청하기"
+  },
+  {
+   "source_key": "hackers|2026-12-12|briefing|secondary|교육학논술명중호2028학년도대비교육학합격설명회1212토진행",
+   "academy": "해커스임용",
+   "kind": "briefing",
+   "title": "[교육학 논술] [명중호] 2028학년도 대비 교육학 합격설명회 (12/12(토) 진행!)",
+   "starts_on": "2026-12-12",
+   "level": "secondary",
+   "area": null,
+   "subject_code": null,
+   "url": "https://mteacher.hackers.com/bbs/lec_plan/main/lec_plan_main_view/57241",
+   "raw": "[교육학 논술] [명중호] 2028학년도 대비 교육학 합격설명회 (12/12(토) 진행!)"
   },
   {
    "source_key": "hackers|2026-12-12|briefing|secondary|교육학논술강하라2028학년도대비교육학합격설명회1212토진행",
@@ -198,7 +186,7 @@
   {
    "site": "hackers",
    "url": "https://mteacher.hackers.com/",
-   "links": 184
+   "links": 185
   },
   {
    "site": "hackers",
@@ -208,7 +196,7 @@
   {
    "site": "hackers",
    "url": "https://mteacher.hackers.com",
-   "links": 184
+   "links": 185
   },
   {
    "site": "hackers",
@@ -219,6 +207,11 @@
    "site": "hackers",
    "url": "https://mteacher.hackers.com/bbs/notice/main/notice_main_view/53890",
    "links": 125
+  },
+  {
+   "site": "hackers",
+   "url": "https://mteacher.hackers.com/bbs/lec_plan/main/lec_plan_main_view/57241",
+   "links": 123
   },
   {
    "site": "hackers",
@@ -242,11 +235,6 @@
   },
   {
    "site": "hackers",
-   "url": "https://mteacher.hackers.com/bbs/lec_plan/main/lec_plan_main_view/57231",
-   "links": 123
-  },
-  {
-   "site": "hackers",
    "url": "https://mteacher.hackers.com/?c=event_new&evt_cd=48324622",
    "body_date": null
   },
@@ -263,7 +251,7 @@
   {
    "site": "ssamplus",
    "url": "https://www.ssamplus.com/",
-   "links": 870
+   "links": 976
   },
   {
    "site": "ssamplus",
@@ -302,23 +290,23 @@
   },
   {
    "site": "ssamplus",
-   "url": "https://www.ssamplus.com/notice/26556",
+   "url": "https://www.ssamplus.com/notice/26665",
    "links": 17
   },
   {
    "site": "ssamplus",
-   "url": "https://www.ssamplus.com/notice/26267",
-   "links": 19
+   "url": "https://www.ssamplus.com/notice/26613",
+   "links": 16
   },
   {
    "site": "ssamplus",
-   "url": "https://www.ssamplus.com/notice/22843",
-   "links": 24
+   "url": "https://www.ssamplus.com/notice/26681",
+   "links": 21
   },
   {
    "site": "ssamplus",
-   "url": "https://www.ssamplus.com/notice/22631",
-   "links": 18
+   "url": "https://www.ssamplus.com/notice/26675",
+   "links": 21
   },
   {
    "site": "ssamplus",
@@ -334,11 +322,6 @@
    "site": "ssamplus",
    "url": "https://www.ssamplus.com/notice/26587",
    "body_date": null
-  },
-  {
-   "site": "ssamplus",
-   "url": "https://www.ssamplus.com/notice/26556",
-   "body_date": "2026-11-27"
   },
   {
    "site": "ssamplus",
@@ -421,14 +404,9 @@
    "body_date": "2027-05-01"
   },
   {
-   "site": "ssamplus",
-   "url": "https://www.ssamplus.com/notice/26266",
-   "body_date": null
-  },
-  {
    "site": "pmg",
    "url": "https://www.pmg.co.kr/user/pmg/main.asp",
-   "links": 191
+   "links": 192
   },
   {
    "site": "pmg",
@@ -462,11 +440,6 @@
   },
   {
    "site": "pmg",
-   "url": "https://www.pmg.co.kr/user/plo/event/event_261117.asp",
-   "links": 57
-  },
-  {
-   "site": "pmg",
    "url": "https://www.pmg.co.kr/user/plac/event/event_261127.asp",
    "links": 12
   },
@@ -483,16 +456,21 @@
   {
    "site": "pmg",
    "url": "https://www.pmg.co.kr/user/pna/event/event_261117j.asp",
-   "links": 74
+   "links": 71
   },
   {
    "site": "pmg",
-   "url": "https://www.pmg.co.kr/User/new-smart/board/board_common2022.asp?bbsid=285&ID=226610403&NUMBER=285",
-   "links": 2
+   "url": "https://www.pmg.co.kr/user/phjo/event/event_240129a.asp",
+   "links": 36
   },
   {
    "site": "pmg",
-   "url": "https://www.pmg.co.kr/User/new-smart/board/board_common2022.asp?bbsid=285&ID=226610403&NUMBER=285",
+   "url": "https://www.pmg.co.kr/User/new-smart/board/board_common2022.asp?bbsid=2656&ID=226612505&NUMBER=2656",
+   "links": 4
+  },
+  {
+   "site": "pmg",
+   "url": "https://www.pmg.co.kr/User/new-smart/board/board_common2022.asp?bbsid=2656&ID=226612505&NUMBER=2656",
    "body_date": null
   },
   {
@@ -514,18 +492,23 @@
   },
   {
    "site": "hackers",
-   "text": "2027학년도 2차 최종합격반",
-   "url": "https://mteacher.hackers.com/?c=event_new&evt_cd=48324622"
-  },
-  {
-   "site": "hackers",
    "text": "2028학년도 대비 합격전략 설명회",
    "url": "https://mteacher.hackers.com"
   },
   {
    "site": "hackers",
+   "text": "2027학년도 2차 최종합격반",
+   "url": "https://mteacher.hackers.com/?c=event_new&evt_cd=48324622"
+  },
+  {
+   "site": "hackers",
    "text": "권영주 전공영어 2027학년도 2차 대비반 안내",
    "url": "https://teacher.hackers.com/board/?r=teacher&m=bbs&bid=lec_plan&uid=57044&pcmobile=Y"
+  },
+  {
+   "site": "hackers",
+   "text": "[교육학 논술] [명중호] 2028학년도 대비 교육학 합격설명회 (12/12(토) 진행!)",
+   "url": "https://mteacher.hackers.com/bbs/lec_plan/main/lec_plan_main_view/57241"
   },
   {
    "site": "hackers",
@@ -569,18 +552,23 @@
   },
   {
    "site": "hackers",
-   "text": "2027학년도 2차 최종합격반",
-   "url": "https://mteacher.hackers.com/?c=event_new&evt_cd=48324622"
-  },
-  {
-   "site": "hackers",
    "text": "2028학년도 대비 합격전략 설명회",
    "url": "https://mteacher.hackers.com"
   },
   {
    "site": "hackers",
+   "text": "2027학년도 2차 최종합격반",
+   "url": "https://mteacher.hackers.com/?c=event_new&evt_cd=48324622"
+  },
+  {
+   "site": "hackers",
    "text": "권영주 전공영어 2027학년도 2차 대비반 안내",
    "url": "https://teacher.hackers.com/board/?r=teacher&m=bbs&bid=lec_plan&uid=57044&pcmobile=Y"
+  },
+  {
+   "site": "hackers",
+   "text": "[교육학 논술] [명중호] 2028학년도 대비 교육학 합격설명회 (12/12(토) 진행!)",
+   "url": "https://mteacher.hackers.com/bbs/lec_plan/main/lec_plan_main_view/57241"
   },
   {
    "site": "hackers",
@@ -706,46 +694,6 @@
    "site": "ssamplus",
    "text": "[2028 희소티처스 설명회] 💕접수 오픈💕 연간 최대 할인의 기회!",
    "url": "https://www.ssamplus.com/notice/26587"
-  },
-  {
-   "site": "ssamplus",
-   "text": "[역사 김구팀] 12월 2차 대비반 💙11월 30일 단 하루! 추가 접수 진행💙",
-   "url": "https://www.ssamplus.com/notice/26619"
-  },
-  {
-   "site": "ssamplus",
-   "text": "[역사 김구팀] 12월 2차 대비반 💙11월 30일 단 하루! 추가 접수 진행💙",
-   "url": "https://www.ssamplus.com/notice/26619"
-  },
-  {
-   "site": "ssamplus",
-   "text": "[국어 송헌/김준팀] 최종합격을 위한 2차 수업실연 대비 특강 안내",
-   "url": "https://www.ssamplus.com/notice/26556"
-  },
-  {
-   "site": "ssamplus",
-   "text": "[국어 송헌/김준팀] 최종합격을 위한 2차 수업실연 대비 특강 안내",
-   "url": "https://www.ssamplus.com/notice/26556"
-  },
-  {
-   "site": "ssamplus",
-   "text": "[역사 김구팀] 압도적 1위, 김구팀이 떴다! 한국교원대 대학특강🌟",
-   "url": "https://www.ssamplus.com/notice/26267"
-  },
-  {
-   "site": "ssamplus",
-   "text": "[역사 김구팀] 압도적 1위, 김구팀이 떴다! 한국교원대 대학특강🌟",
-   "url": "https://www.ssamplus.com/notice/26267"
-  },
-  {
-   "site": "ssamplus",
-   "text": "[종합] 2026학년도 중등/중특 교사 최종 합격선(모집인원/경쟁률포함) 현황",
-   "url": "https://www.ssamplus.com/inside/exam-notice/25663"
-  },
-  {
-   "site": "ssamplus",
-   "text": "[종합] 2026학년도 중등/중특 교사 최종 합격선(모집인원/경쟁률포함) 현황",
-   "url": "https://www.ssamplus.com/inside/exam-notice/25663"
   },
   {
    "site": "ssamplus",
@@ -1134,41 +1082,6 @@
   },
   {
    "site": "ssamplus",
-   "text": "[ 국어 송헌 & 김준 ] 2 차 수업실연 대비 특강 신청 바로가기",
-   "url": "https://www.ssamplus.com/teachers/225/lectures-online?divCd=0301"
-  },
-  {
-   "site": "ssamplus",
-   "text": "[보건 김기영] 파이널 정리 <올해 나> 특강 신청안내",
-   "url": "https://www.ssamplus.com/notice/26550"
-  },
-  {
-   "site": "ssamplus",
-   "text": "2028 희소 티처스 설명회",
-   "url": "https://www.ssamplus.com/inc/fullsize/2028_presentation"
-  },
-  {
-   "site": "ssamplus",
-   "text": "무료강의/특강",
-   "url": "https://www.ssamplus.com/free"
-  },
-  {
-   "site": "ssamplus",
-   "text": "전공역사 김구팀 9-11월 모의고사 신청하기 >>",
-   "url": "https://www.ssamplus.com/teachers/342/lectures/23609"
-  },
-  {
-   "site": "ssamplus",
-   "text": "전공역사 김구팀 베이스캠프 신청하기",
-   "url": "https://www.ssamplus.com/inc/fullsize/2026/24078"
-  },
-  {
-   "site": "ssamplus",
-   "text": "[역사 이순권] 합격을 향한 9~11월 개강강의 안내",
-   "url": "https://www.ssamplus.com/notice/26266"
-  },
-  {
-   "site": "ssamplus",
    "text": "2028 희소 티처스 설명회",
    "url": "https://www.ssamplus.com/inc/fullsize/2028_presentation"
   },
@@ -1186,6 +1099,36 @@
    "site": "ssamplus",
    "text": "무료강의/특강",
    "url": "https://www.ssamplus.com/free"
+  },
+  {
+   "site": "ssamplus",
+   "text": "[ 미술 위상팀 ] 기출해설 특강 신청하기 >>",
+   "url": "https://www.ssamplus.com/teachers/49/lectures/24686"
+  },
+  {
+   "site": "ssamplus",
+   "text": "[ 미술 위상팀 ] 2028 희소티처스 설명회 신청 바로가기 >>",
+   "url": "https://www.ssamplus.com/inc/fullsize/2028_presentation"
+  },
+  {
+   "site": "ssamplus",
+   "text": "2028 희소 티처스 설명회",
+   "url": "https://www.ssamplus.com/inc/fullsize/2028_presentation"
+  },
+  {
+   "site": "ssamplus",
+   "text": "무료강의/특강",
+   "url": "https://www.ssamplus.com/free"
+  },
+  {
+   "site": "ssamplus",
+   "text": "[ 교 육 학 김 현] 2027 학년도 기출해설 특강 신청 바로가기 >>",
+   "url": "https://www.ssamplus.com/teachers/249/lectures/24685"
+  },
+  {
+   "site": "ssamplus",
+   "text": "2028 희소 티처스 설명회 신청하기",
+   "url": "https://www.ssamplus.com/inc/fullsize/2028_presentation"
   },
   {
    "site": "ssamplus",
@@ -1219,8 +1162,8 @@
   },
   {
    "site": "pmg",
-   "text": "임용 [이희명팀 역사] 2028학년도 대비 합격전략 설명회 2026.12.03",
-   "url": "https://www.pmg.co.kr/User/new-smart/board/board_common2022.asp?bbsid=285&ID=226610403&NUMBER=285"
+   "text": "임용 [김동현팀 전공보건] 2027학년도 문제해설 및 2차 면접특강 영상 안내 2026.12.04",
+   "url": "https://www.pmg.co.kr/User/new-smart/board/board_common2022.asp?bbsid=2656&ID=226612505&NUMBER=2656"
   },
   {
    "site": "pmg",
@@ -1424,76 +1367,6 @@
   },
   {
    "site": "pmg",
-   "text": "전국 모의고사",
-   "url": "https://www.pmg.co.kr/User/plo/pmglab/pmglab_full2.asp"
-  },
-  {
-   "site": "pmg",
-   "text": "나의모의고사",
-   "url": "https://www.pmg.co.kr/User/plo/pmglab/pmglab_full3.asp"
-  },
-  {
-   "site": "pmg",
-   "text": "나의모의고사",
-   "url": "https://www.pmg.co.kr/User/plo/pmglab/pmglab_full3.asp"
-  },
-  {
-   "site": "pmg",
-   "text": "클라쓰라이브 9-10월 마무리 특강",
-   "url": "https://www.pmg.co.kr/jehu/acad/gpgosi/event/event_261102.asp"
-  },
-  {
-   "site": "pmg",
-   "text": "합격까지의 수강 지원에 기출특강까지 2027 기출 평생회원",
-   "url": "https://www.pmg.co.kr/user/plo/event/event_pre_member.asp"
-  },
-  {
-   "site": "pmg",
-   "text": "단원별 모의고사",
-   "url": "https://www.pmg.co.kr/user/plo/lecture/lecture_list.asp?JK=01&JJ=01&CT=09&StartYM=201712"
-  },
-  {
-   "site": "pmg",
-   "text": "동형 모의고사",
-   "url": "https://www.pmg.co.kr/user/plo/lecture/lecture_list.asp?JK=01&JJ=01&CT=52"
-  },
-  {
-   "site": "pmg",
-   "text": "압도적 강의&혜택 추천특강",
-   "url": "https://www.pmg.co.kr/user/plo/event/event_261117.asp"
-  },
-  {
-   "site": "pmg",
-   "text": "단과 강의 압도적 1위 테마기출특강",
-   "url": "https://www.pmg.co.kr/user/plo/event/event_exam_splecture.asp"
-  },
-  {
-   "site": "pmg",
-   "text": "강의가 아니라 필살기를 전합니다 시그니처 특강",
-   "url": "https://www.pmg.co.kr/user/plo/event/event_260819.asp"
-  },
-  {
-   "site": "pmg",
-   "text": "출제되는 테마 중심으로 공략합니다 테마특강",
-   "url": "https://www.pmg.co.kr/user/plo/event/event_260727j.asp"
-  },
-  {
-   "site": "pmg",
-   "text": "오프라인 모의고사",
-   "url": "https://www.pmg.co.kr/User/plo/pmglab/pmglab_full2.asp#offlineGo"
-  },
-  {
-   "site": "pmg",
-   "text": "온라인 모의고사",
-   "url": "https://www.pmg.co.kr/User/plo/pmglab/pmglab_full2.asp#onlineGo"
-  },
-  {
-   "site": "pmg",
-   "text": "봉투모의고사 패키지",
-   "url": "https://www.pmg.co.kr/User/plo/pmglab/pmglab_full2.asp#online_package"
-  },
-  {
-   "site": "pmg",
    "text": "합격 후, 첫취업, 현직 중개회사에 직접물어보세요 / 합격자 취업설명회",
    "url": "https://www.pmg.co.kr/user/plo/event/event_261202j.asp"
   },
@@ -1554,11 +1427,6 @@
   },
   {
    "site": "pmg",
-   "text": "· 무료특강",
-   "url": "https://www.pmg.co.kr/user/dac/lecture/free_lecture.asp?jk=02&jj=06&jy=0T&ct=0T&ib=0&SJ=0T"
-  },
-  {
-   "site": "pmg",
    "text": "동형 모의고사 문제풀이",
    "url": "https://www.pmg.co.kr/user/pno/lecture/lecture_list.asp?jk=02&jj=02&ct=32&ib=0"
   },
@@ -1601,6 +1469,11 @@
    "site": "pmg",
    "text": "군무원 전원합격반",
    "url": "https://www.pmg.co.kr/user/dac/event/event_250812.asp"
+  },
+  {
+   "site": "pmg",
+   "text": "02_2027_보건교사_임용_심층면접_가이드특강-1202.pdf",
+   "url": "https://att.pmg.co.kr/EtcData/board/4000/02_2027_보건교사_임용_심층면접_가이드특강-1202.pdf"
   }
  ]
 }
